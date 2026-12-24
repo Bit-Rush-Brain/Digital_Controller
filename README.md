@@ -10,12 +10,12 @@ Write the truth table and clock/reset assumptions, and validate them.
 Verilog, Cadence ncverilog, SimVision (Linux)
 
 ## Files
-- `input/`: practice data and data dictionary (synthetic)
-- `output/truth_table.csv`: 16-row truth table
-- `tb/`: testbench
-- `evidence/`: waveform and simulation log
+- `practice-data.csv`, `data-dictionary.csv`: synthetic input data
+- `truth_table.csv`: 16-row truth table
+- `digital_controller.v`: design
+- `digital_controller_tb.v`: testbench
+- `Evidence_waveform.png`: simulation waveform
 - `validation-template.csv`: test results
-
 ---
 
 ## Logic
