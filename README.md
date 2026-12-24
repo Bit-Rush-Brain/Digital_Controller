@@ -32,7 +32,7 @@ Verilog, Cadence ncverilog, SimVision (Linux)
 
 ## How to Run
 ```
-ncverilog rtl/digital_controller.v tb/digital_controller_tb.v +access+rwc +gui
+ncverilog digital_controller.v tb digital_controller_tb.v +access+rwc +gui
 ```
 Send the signals of `tb` to the waveform window and press Run.
 
@@ -41,9 +41,7 @@ Send the signals of `tb` to the waveform window and press Run.
 2. Derived the logic from the single row with output 1 (T08).
 3. Wrote the design and testbench, then simulated.
 4. Recorded results in `validation-template.csv`.
-
-## Changes Made
-`expected_output` is named `out` in the design and truth table.
+5. 
 
 ## Limitations
 - Outputs are checked by inspection, not automatically
