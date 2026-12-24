@@ -1,12 +1,12 @@
 module digital_controller(
     input      clk, reset, enable, input_a, input_b,
-    output reg out
+    output reg expected_output
 );
     // synchronous, active-high reset
     always @(posedge clk) begin
         if (reset)
-            out <= 1'b0;
+            expected_output <= 1'b0;
         else
-            out <= enable & input_a & input_b;
+            expected_output <= enable & input_a & input_b;
     end
 endmodule
