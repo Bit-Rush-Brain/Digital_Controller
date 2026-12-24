@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
 T01,Normal input (case T08: 0111),out=1,1,pass,check waveform from 75ns to 85ns
-T02,Missing or empty input (M01: input_a=x),out=x,observed=x,fail,check waveform from 165ns to 170ns
-T03,Constraint violation (C01: input_a=2),rejected,out=x,fail,manual check
+T02,Missing or empty input (M01: input_a=x),out=x,x,fail,check waveform from 165ns to 170ns
+T03,Constraint violation (C01: input_a=2),rejected,x,fail,manual check
