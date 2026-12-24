@@ -1,10 +1,10 @@
-`timescale 1ns/1ps
+
 module tb;
     reg clk = 0, reset, enable, input_a, input_b;
-    wire out;
+    wire expected_output;
 
     digital_controller dut (.clk(clk), .reset(reset), .enable(enable),
-                            .input_a(input_a), .input_b(input_b), .out(out));
+                            .input_a(input_a), .input_b(input_b), .expected_output(expected_output));
 
     always #5 clk = ~clk;
 
