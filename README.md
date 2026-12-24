@@ -12,7 +12,6 @@ Verilog, Cadence ncverilog, SimVision (Linux)
 ## Files
 - `input/`: practice data and data dictionary (synthetic)
 - `output/truth_table.csv`: 16-row truth table
-- `rtl/`: design
 - `tb/`: testbench
 - `evidence/`: waveform and simulation log
 - `validation-template.csv`: test results
@@ -47,6 +46,5 @@ Send the signals of `tb` to the waveform window and press Run.
 `expected_output` is named `out` in the design and truth table.
 
 ## Limitations
-- The invalid-value check (input_a = 2) is manual; the RTL cannot detect it
 - Outputs are checked by inspection, not automatically
 - Synthesis and timing analysis were not done
